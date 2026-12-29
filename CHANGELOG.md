@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.2 — 2026-12-29
+
+- **同步上游 0.8.1。** 包含上游的 HTTP/2 重试修复（详见下方 0.8.1 条目）及模型目录测试更新。
+- **适配 DSH 0.4.0-alpha.1。** `engines.dsh` 改为 `^0.4.0-alpha.1`，DSH peer/dev 依赖升至 `0.4.0-alpha.1`，`@earendil-works/pi-ai` 升至 `^1.11.0`，`@deepseek-ai/cordis` 升至 `~4.2.2-alpha.3`；模型目录测试辅助改为使用 `@deepseek-ai/dsh-api-settings-controller` 的 `ModelController` 并按 0.4 补充 `ctx.get`；已通过 typecheck、93 个测试文件 671 项测试与构建，并在 DSH 0.4.0-rc.1 上加载。仍在使用 DSH 0.3 的用户请固定 `dsh-magpie-connector@0.8.1`。
+
 ## 0.8.1 — 2026-12-25
 
 - **修复上游 HTTP/2 流失败未触发重试（prgrmrwy/dsh-magpie-connector#23、#24，感谢 @AbelKeithsun）。** 生成流返回 `upstream_http2_stream_error` / `Upstream HTTP/2 stream failed` 时，现在归为可重试的 `TRANSPORT`，交给 DSH 的 `llm-retry`；此前会落到不可重试的 `MAGPIE_GENERATION_FAILED`。
