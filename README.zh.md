@@ -39,7 +39,7 @@
 dsh plugin --profile web add dsh-magpie-connector
 ```
 
-重启 DSH 并刷新页面。在 [ohmydsh](https://github.com/prgrmrwy/ohmydsh) 中也可以直接启用 local `dsh-magpie-connector` manifest 条目后重新构建。已验证 DSH `0.4.0-alpha.1`、Web UI、Node.js `^24.22.3 || >=26.13.1` 和 React 19。本分支要求 `^0.4.0-alpha.1`；DSH 0.3.x 请使用上游 Connector 0.8.1，DSH 0.2.2-rc.1 请保留 Connector 0.7.7。
+重启 DSH 并刷新页面。在 [ohmydsh](https://github.com/prgrmrwy/ohmydsh) 中也可以直接启用 local `dsh-magpie-connector` manifest 条目后重新构建。已验证 DSH `0.4.1-alpha.1`、Web UI、Node.js `^24.22.3 || >=26.13.1` 和 React 19。本分支要求 `>=0.4.1-alpha.1`，不设版本上限，后续 DSH 发布不会被插件的版本声明拦下；DSH 0.3.x 请使用上游 Connector 0.8.1，DSH 0.2.2-rc.1 请保留 Connector 0.7.7。
 
 > **0.3.0 BREAKING 升级**：旧的单一 route `dsh-magpie-connector` 已退役。保存在它上面的会话与默认模型不再可用，请在 `Magpie (…)` 分组中重选模型。其它依赖精确 route id 的配置（例如子任务路由、出口豁免列表）需改成新的 `dsh-magpie-connector-<owner>`。
 

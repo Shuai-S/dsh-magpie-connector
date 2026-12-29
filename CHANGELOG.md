@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.3 — 2026-12-30
+
+- **适配 DSH 0.4.1-alpha.1，并取消插件版本上限。** `engines.dsh` 改为 `>=0.4.1-alpha.1`；`peerDependencies` 里的 `@deepseek-ai/cordis` 改为 `>=4.3.1-alpha.1`，各 DSH 包改为 `>=0.4.1-alpha.1`，不再声明 `<0.5.0-0` 等最高版本，后续 DSH 升级（含预发布版）不会被版本声明拦截。开发依赖升至 DSH `0.4.1-alpha.1` 与 `@deepseek-ai/cordis ~4.3.1-alpha.1`。已通过 typecheck、93 个测试文件 671 项测试和构建，并在 DSH `0.4.1-alpha.1` 的 Web profile 中加载、调用设置接口成功。DSH 0.3.x 请继续使用上游 Connector 0.8.1。
+
 ## 0.8.2 — 2026-12-29
 
 - **同步上游 0.8.1。** 包含上游的 HTTP/2 重试修复（详见下方 0.8.1 条目）及模型目录测试更新。
